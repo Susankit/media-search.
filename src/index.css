@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import 'remixicon/fonts/remixicon.css';
+
+#bottom{
+    background:linear-gradient(transparent, black);
+}
+
+:root{
+    --bg-primary : #061923;
+    --color1 : #0B2A3D;
+    --color2 : #104E6F;
+    --color3 : #1E7EA0;
+    --color4 : #4DB6D6;
+    --color5 : #A9E4F7;
+    --color6 : #E6F8FF;
+    --creamy-white : #FAF9F6;
+}
+
+.typing-text {
+    display: inline-block;
+    white-space: nowrap;
+    clip-path: inset(0 100% 0 0);
+    
+    animation: typing 5s infinite;
+}
+
+@keyframes typing {
+    /* Start typing */
+    0% {
+        clip-path: inset(0 100% 0 0);
+        animation-timing-function: steps(10, end);
+    }
+
+    /* Fully visible */
+    40% {
+        clip-path: inset(0 0 0 0);
+    }
+
+    /* Remain visible */
+    60% {
+        clip-path: inset(0 0 0 0);
+        animation-timing-function: steps(10, end);
+    }
+
+    /* Completely disappear */
+    100% {
+        clip-path: inset(0 100% 0 0);
+    }
+}

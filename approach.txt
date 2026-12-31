@@ -1,0 +1,26 @@
+1. Make an .env file and put our API key in the VITE_UNSPLASH_KEY and VITE_PIXABAY_KEY
+
+2. To find our API key, go to the unsplash -> login -> menu-> developers API -> your apps -> media search -> copy the access key from there and paste into VITE_UNSPLASH_KEY. Similarly do for Pixabay as well
+
+3. Make api folder in src and make a file mediaApi.js in this folder
+
+4. mediaApi.js -> import axios and first store the api key of unsplash and Pixabay (const UNSPLASH_KEY = import.meta.env.VITE_UNSPLASH_KEY) 
+
+5. mediaApi.js -> make a async function fetchPhotos and same for fetchVideos and export them
+
+// JUST FOR CHECK -> create buttons in App.jsx -> Get Photos and Get Videos and add onClick on them and when clicked fetchPhotos and fetchVideos function should be called
+
+6. make a redux folder in src and make store.js file and features folder in redux
+
+7.store.js -> first of all import configureStore from @reduxjs/toolkit then create a store in store variable by configureStore({
+    // add reducers here
+    reducer:{
+
+    }
+})
+
+8. in features folder create searchSlice.js -> import createSlice from @reduxjs/toolkit and export a slice named searchSlice created by createSlice({
+    name:"",
+    initialstate, // pass all the initial states
+    reducers, // make functions to set all initial states 
+}) 
